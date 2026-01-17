@@ -1,0 +1,26 @@
+{
+    "friends":
+    [
+    {
+    "name":"Rifat",
+    "age":24
+    },
+
+    {
+    "name":"Shifat",
+    "age":30
+    }
+    ],
+     "students":
+    [
+    {
+    "name":"Rifat",
+    "age":24
+    },
+
+    {
+    "name":"Shifat",
+    "age":30
+    }
+    ]
+}

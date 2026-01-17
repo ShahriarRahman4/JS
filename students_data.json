@@ -1,0 +1,41 @@
+{
+    "students" :[
+    {
+    "name" : "Shahriar Rahman",
+"middlename" :null,
+"age":24,
+"cgpa":3.64,
+"isRegistered":true,
+"language" : ["Bengali","English"],
+"friends" :[
+    {
+        "name":"Atique",
+        "age":24
+    },
+    {
+        "name":"Lam",
+        "age":28
+    }
+]
+},
+
+{
+    "name" : "Lutfor Rahman",
+"middlename" :null,
+"age":30,
+"cgpa":3.94,
+"isRegistered":true,
+"language" : ["Bengali","English"],
+"friends" :[
+    {
+        "name":"jacky",
+        "age":29
+    },
+    {
+        "name":"kobir",
+        "age":34
+    }
+]
+}
+]
+}
